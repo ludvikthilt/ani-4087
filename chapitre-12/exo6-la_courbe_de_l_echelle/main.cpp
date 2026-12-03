@@ -9,7 +9,7 @@ int main() {
   long long recommendedWidth = width;
   long long recommendedHeight = height;
   if (mode == "SIMULATEUR") {
-    recommendedWidth /= 2;
+    recommendedWidth = width / 2;
   }
   std::cout << "RECOMMANDE " << recommendedWidth << ' ' << recommendedHeight
             << '\n';
@@ -44,7 +44,7 @@ int main() {
     }
   }
   if (bestScale < 0) {
-    std::cout << "MEILLEURE_AUCUNE\n";
+    std::cout << "MEILLEURE AUCUNE\n";
   } else {
     std::cout << "MEILLEURE " << bestScale << '\n';
   }

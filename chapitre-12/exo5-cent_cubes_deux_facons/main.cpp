@@ -11,7 +11,7 @@ int main() {
   int objectCount = 0;
   std::cin >> objectCount;
   if (objectCount == 0) {
-    std::cout << "AUCUN_GROUPE\n";
+    std::cout << "AUCUN GROUPE\n";
     std::cout << "UN_PAR_UN 0 CPU 0\n";
     std::cout << "INSTANCIE 0 CPU 0\n";
     std::cout << "GAIN 0\n";

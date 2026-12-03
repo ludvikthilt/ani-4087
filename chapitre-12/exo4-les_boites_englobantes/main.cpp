@@ -1,4 +1,5 @@
 #include <iostream>
+#include <vector>
 
 struct Point {
   long long x;
@@ -38,10 +39,11 @@ bool eliminated(long long cx, long long cz, int yaw, long long far,
 int main() {
   long long far = 0;
   int viewCount = 0;
-  if (!(std::cin >> far >> viewCount))
+  if (!(std::cin >> far >> viewCount)) {
     return 0;
+  }
   if (viewCount == 0) {
-    std::cout << "AUCUNE_VUE\n";
+    std::cout << "AUCUNE VUE\n";
     return 0;
   }
   struct View {
@@ -49,9 +51,9 @@ int main() {
     long long cz;
     int yaw;
   };
-  View views[1000];
-  for (int v = 1; v <= viewCount; ++v) {
-    std::cin >> views[v - 1].cx >> views[v - 1].cz >> views[v - 1].yaw;
+  std::vector<View> views(static_cast<std::size_t>(viewCount));
+  for (View &view : views) {
+    std::cin >> view.cx >> view.cz >> view.yaw;
   }
   int objectCount = 0;
   std::cin >> objectCount;
@@ -61,16 +63,16 @@ int main() {
     long long hx;
     long long hz;
   };
-  Object objects[1000];
+  std::vector<Object> objects(static_cast<std::size_t>(objectCount));
   for (int i = 0; i < objectCount; ++i) {
     std::cin >> objects[i].x >> objects[i].z >> objects[i].hx >> objects[i].hz;
   }
-  for (int v = 1; v <= viewCount; ++v) {
+  for (int v = 0; v < viewCount; ++v) {
     int justEliminated = 0;
     int justDrawn = 0;
     int forgottenEliminated = 0;
     int forgottenDrawn = 0;
-    const View &view = views[v - 1];
+    const View &view = views[static_cast<std::size_t>(v)];
     for (int i = 0; i < objectCount; ++i) {
       if (eliminated(view.cx, view.cz, view.yaw, far, objects[i].x,
                      objects[i].z, objects[i].hx, objects[i].hz)) {
@@ -85,9 +87,9 @@ int main() {
         ++forgottenDrawn;
       }
     }
-    std::cout << "VUE " << v << " JUSTE ELIMINES " << justEliminated
+    std::cout << "VUE " << v + 1 << " JUSTE ELIMINES " << justEliminated
               << " DESSINES " << justDrawn << '\n';
-    std::cout << "VUE " << v << " OUBLI ELIMINES " << forgottenEliminated
+    std::cout << "VUE " << v + 1 << " OUBLI ELIMINES " << forgottenEliminated
               << " DESSINES " << forgottenDrawn << '\n';
   }
 }
