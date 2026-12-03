@@ -6,7 +6,7 @@ int main() {
   int n = 0;
   std::cin >> n;
   if (n == 0) {
-    std::cout << "AUCUNE_CONFIGURATION\n";
+    std::cout << "AUCUNE CONFIGURATION\n";
     return 0;
   }
   std::vector<std::string> names;

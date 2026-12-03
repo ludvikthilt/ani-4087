@@ -6,7 +6,7 @@ int main() {
   int n = 0;
   std::cin >> n;
   if (n == 0) {
-    std::cout << "AUCUNE_MESURE\n";
+    std::cout << "AUCUNE MESURE\n";
     return 0;
   }
   std::vector<long long> gpu(n), cpu(n), orders(n), eliminated(n), lots(n);
