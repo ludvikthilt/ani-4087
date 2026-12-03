@@ -25,14 +25,14 @@ int main() {
   std::cout << "MONO " << mono << '\n';
   std::cout << "STEREO " << stereo << '\n';
   if (mono == 0) {
-    std::cout << "RAPPORT_AUCUN\n";
+    std::cout << "RAPPORT AUCUN\n";
   } else {
     std::cout << "RAPPORT " << (stereo * 100) / mono << '\n';
   }
   std::cout << "NAIF " << naive << '\n';
   std::cout << "ECONOMIE " << (naive - stereo) << '\n';
   if (doubling.empty()) {
-    std::cout << "DOUBLENT_AUCUN\n";
+    std::cout << "DOUBLENT AUCUN\n";
   } else {
     std::cout << "DOUBLENT";
     for (const std::string &name : doubling) {

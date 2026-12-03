@@ -33,10 +33,10 @@ int main() {
               << '\n';
   }
   if (gpuMedian > cpuMedian) {
-    std::cout << "LIMITE_CARTE\n";
+    std::cout << "LIMITE CARTE\n";
   } else if (cpuMedian > gpuMedian) {
-    std::cout << "LIMITE_PROCESSEUR\n";
+    std::cout << "LIMITE PROCESSEUR\n";
   } else {
-    std::cout << "LIMITE_EGALITE\n";
+    std::cout << "LIMITE EGALITE\n";
   }
 }
