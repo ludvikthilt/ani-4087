@@ -1,0 +1,3 @@
+La moyenne : Une moyenne de 10652 microsecondes reste sous le budget de 11100 microsecondes, mais six images dépassent ce budget: la moyenne seule masque les dépassements visibles dans les images.
+Réparties ou groupées : Les dépassements forment une série principale de cinq images consécutives, de l’image 15 à l’image 19, puis une vingt-quatrième image isolée; ils sont donc surtout groupés.
+Une cause possible : Une suspension prolongée, une charge ponctuelle de compilation ou une longue attente de synchronisation peut expliquer cette série groupée de temps élevés.

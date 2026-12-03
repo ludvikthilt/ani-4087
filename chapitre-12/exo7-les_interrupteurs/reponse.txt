@@ -1,0 +1,3 @@
+Le classement : Le post_traitement coûte 1140 microsecondes, suivi des ombres à 410, des textures à 230, du brouillard à 30 et de l’instanciation à -1220.
+La surprise : Un coût négatif signifie que couper l’instanciation fait perdre 1220 microsecondes : le poste peut au contraire accélérer la trame selon les mesures.
+Ce qui dépend des pixels : La post-traitement suit surtout les pixels, donc son coût grossirait si la résolution montait; les ombres, textures ou l’instanciation suivent davantage les objets dessinés et les ordres.

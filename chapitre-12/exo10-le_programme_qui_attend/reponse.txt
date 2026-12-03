@@ -1,0 +1,3 @@
+Première mesure : Dans vsync_active, les temps GPU 2100 et CPU 2600 restent tous deux sous la moitié du budget, mais l’intervalle médian 16666 microsecondes dépasse le budget; la cadence vaut 60 et le programme attend probablement la synchronisation verticale.
+Seconde mesure : Avec vsync coupé, l’intervalle tombe à 2750 microsecondes et la cadence monte à 363; les temps GPU et CPU restent 2100 et 2600, donc le plafond dépendait surtout de l’attente, pas du travail GPU ou CPU.
+L’optimiseur pressé : Il aurait tenté d’ajuster les ombres, la résolution ou les ordres pour scene_lourde, mais cela n’aurait pas changé la série active: la carte et le processeur sont faibles et le temps supplémentaire vient de l’attente de synchronisation.
